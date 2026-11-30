@@ -1033,6 +1033,19 @@ _FULLTEXT_SKIP = ("tenderweek.com", "etender.uzex.uz", "xarid.uzex.uz",
                   "xt-xarid.uz", "t.me")   # SPA или стены логина — там нечего забирать
 
 
+def strip_quantum_template(item: dict) -> None:
+    """ПРООН на UNGM: вместо описания — шаблон «зарегистрируйтесь в Quantum», ТЗ видят только
+    участники (документы UNGM закрыты robots.txt). Шаблон и пометка «биоразнообразие» из блока
+    устойчивости сбивали модель: по одному названию она ставила то 5, то 7 (30.11.2026)."""
+    text = item.get("full_text") or ""
+    if "quantum.partneragencies" not in text.lower():
+        return
+    head = text.split("\nDescription", 1)[0]
+    item["full_text"] = (head + "\n\nТЗ НЕ ОПУБЛИКОВАНО: описание на UNGM — шаблон регистрации ПРООН в Quantum, "
+                         "техзадание видят только участники.")
+    item.setdefault("meta", {})["tor_hidden"] = True
+
+
 def fetch_full_page_text(url: str) -> str:
     """Основной текст страницы (как в v4): для новостей и server-rendered извещений
     (UNGM, UNDP, uzjobs). Возвращает '' при любых проблемах."""

@@ -244,6 +244,7 @@ def run(send_telegram: bool = True):
                 page_text = sources.fetch_full_page_text(it.get("url", ""))
                 if len(page_text) > len(it.get("full_text") or ""):
                     it["full_text"] = page_text
+            sources.strip_quantum_template(it)
 
             analysis = None
             if is_act:
