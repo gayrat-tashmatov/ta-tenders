@@ -1033,17 +1033,29 @@ _FULLTEXT_SKIP = ("tenderweek.com", "etender.uzex.uz", "xarid.uzex.uz",
                   "xt-xarid.uz", "t.me")   # SPA или стены логина — там нечего забирать
 
 
+_QUANTUM_BOILERPLATE = re.compile(
+    r"dear participants|intend to submit|draft response|messaging functionality|quantum|"
+    r"register|profile|password|username|subscribe|notifications|online system|"
+    r"contact details of this|resources-for-bidders|^https?://|^[.\s]*$", re.I)
+
+
 def strip_quantum_template(item: dict) -> None:
-    """ПРООН на UNGM: вместо описания — шаблон «зарегистрируйтесь в Quantum», ТЗ видят только
-    участники (документы UNGM закрыты robots.txt). Шаблон и пометка «биоразнообразие» из блока
-    устойчивости сбивали модель: по одному названию она ставила то 5, то 7 (30.11.2026)."""
+    """ПРООН на UNGM: вместо описания — шаблон «зарегистрируйтесь в Quantum», а ТЗ лежит в документах
+    ПРООН, куда бот не ходит (UNGM и сайт ПРООН закрывают их в robots.txt). Шаблон и пометка
+    «биоразнообразие» из блока устойчивости сбивали модель: по одному названию она ставила
+    то 5, то 7 (30.11.2026). Оставляем шапку и живые строки описания (предконкурсная встреча, контакт)."""
     text = item.get("full_text") or ""
     if "quantum.partneragencies" not in text.lower():
         return
-    head = text.split("\nDescription", 1)[0]
-    item["full_text"] = (head + "\n\nТЗ НЕ ОПУБЛИКОВАНО: описание на UNGM — шаблон регистрации ПРООН в Quantum, "
-                         "техзадание видят только участники.")
-    item.setdefault("meta", {})["tor_hidden"] = True
+    head, _, desc = text.partition("\nDescription")
+    desc = re.split(r"\n(?:Contacts|Sustainability|Links|UNSPSC codes)\n", desc, maxsplit=1)[0]
+    kept = [ln.strip() for ln in desc.splitlines() if not _QUANTUM_BOILERPLATE.search(ln.strip())]
+    body = "\n".join(kept)
+    item["full_text"] = head + ("\n\nИз описания:\n" + body if body else "")
+    if len(body) < 400:          # у части извещений под шаблоном есть настоящее описание задания
+        item["full_text"] += ("\n\nТЗ НЕ ПРИЛОЖЕНО: описание на UNGM — шаблон регистрации ПРООН в Quantum, "
+                              "техзадание в этот текст не попало.")
+        item.setdefault("meta", {})["tor_hidden"] = True
 
 
 def fetch_full_page_text(url: str) -> str:
