@@ -1,5 +1,23 @@
 [
  {
+  "id": "etender-527863",
+  "category": "uz_tender",
+  "source": "UZEX e-Tender (конкурс)",
+  "origin": "etender.uzex.uz",
+  "titleRu": "Ландшафтный дизайн проектов благоустройства территорий",
+  "title": "[etender] Hududni tayyorlash va obodonlashtirish, maydonni tekislash, yo‘llarning joylashishini o ‘zgartirish bilan bog‘liq loyihalarning landshaft dizayni xizmati",
+  "summaryRu": "Закупка услуг ландшафтного дизайна для проектов подготовки и благоустройства территорий, выравнивания площадей и изменения маршрутов дорог. Заказчик: научно-исследовательский центр «Эко-энергия» (Кибрайский район, Ташкентская область). Бюджет: 281 450 000 сум. Срок подачи предложений: 1–9 декабря 2026 года.",
+  "buyer": "EKO-ENERGIYA ILMIY TADBIQ ETISH MARKAZI DUK",
+  "deadline": "2026-12-09",
+  "budget": "281 450 000 узбекских сум",
+  "score": 1,
+  "urgency": "низкая",
+  "published": "2026-12-01 09:18:59+00:00",
+  "firstSeen": "2026-12-01T04:48:09+00:00",
+  "npaRefs": [],
+  "url": "https://etender.uzex.uz/lot/527863"
+ },
+ {
   "id": "u-70a4c372e12a1e75",
   "category": "news",
   "source": "UzDaily EN",
