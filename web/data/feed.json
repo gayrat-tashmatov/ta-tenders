@@ -1,5 +1,23 @@
 [
  {
+  "id": "etender-528937",
+  "category": "uz_tender",
+  "source": "UZEX e-Tender (конкурс)",
+  "origin": "etender.uzex.uz",
+  "titleRu": "Печать журнала в типографии",
+  "title": "[etender] Avtomobil yo‘llari ilmiy-tadqiqot instituti” davlat muassasasi tomonidan \"Yangi O‘zbekistonda yillar va yo‘llar\" jo‘rnalini bosmaxonada chop etish xizmatini xarid qilish",
+  "summaryRu": "Государственное учреждение «Научно-исследовательский институт автомобильных дорог» закупает услугу печати журнала «Новый Узбекистан: годы и дороги» в типографии. Бюджет: 49 300 000 узбекских сумов. Место: Ташкент, район Мирзо Улугбека. Срок подачи предложений: до 15 декабря 2026 года.",
+  "buyer": "Avtomobil yo`llari ilmiy-tadqiqot instituti DM",
+  "deadline": "2026-12-15",
+  "budget": "49 300 000 узбекских сумов",
+  "score": 1,
+  "urgency": "низкая",
+  "published": "2026-12-09 20:06:07+00:00",
+  "firstSeen": "2026-12-09T17:21:31+00:00",
+  "npaRefs": [],
+  "url": "https://etender.uzex.uz/lot/528937"
+ },
+ {
   "id": "hcm-undp-38275",
   "category": "job",
   "source": "UNDP (вакансии)",
