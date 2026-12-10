@@ -1,5 +1,23 @@
 [
  {
+  "id": "tw-37023",
+  "category": "uz_tender",
+  "source": "TenderWeek",
+  "origin": "TenderWeek",
+  "titleRu": "Закупка диэлектрических сапог для ТОМ",
+  "title": "[TW] Сапоги диэлектрические.",
+  "summaryRu": "Закупка спецодежды — диэлектрических сапог. Заказчик: ООО «Talimarjan Operations and Maintenance». Категория товара: одежда, спецодежда, обувь и средства индивидуальной защиты. Позиция входит в заявку TOM-PR-2026-127.",
+  "buyer": "ТALIMARJAN OPERATIONS AND MAINTENANCE ООО",
+  "deadline": "2026-12-15",
+  "budget": null,
+  "score": 1,
+  "urgency": "низкая",
+  "published": "2026-12-10 00:00:00+00:00",
+  "firstSeen": "2026-12-10T17:21:12+00:00",
+  "npaRefs": [],
+  "url": "https://www.tenderweek.com/tender-37023"
+ },
+ {
   "id": "lexuz-8659295",
   "category": "legislation",
   "source": "lex.uz",
