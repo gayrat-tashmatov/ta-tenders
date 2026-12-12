@@ -1,5 +1,23 @@
 [
  {
+  "id": "etender-530841",
+  "category": "uz_tender",
+  "source": "UZEX e-Tender (конкурс)",
+  "origin": "etender.uzex.uz",
+  "titleRu": "Модернизация системы оповещения об ЧС местного уровня",
+  "title": "[etender] Lokal darajadagi favqulodda vaziyatlar xavfi yuzaga kelishi haqida O‘zbekiston Respublikasi aholisiga xabar berish va axborot yetkazish avtomatlashtirilgan tizimini modernizatsiya qilish xizmati",
+  "summaryRu": "Закупка услуги по модернизации автоматизированной системы информирования населения Узбекистана об угрозе чрезвычайных ситуаций местного уровня. Заказчик: MAXAM-CHIRCHIQ АЖ (Chirchiq, Tashkent region). Бюджет: 5 070 000 000 UZS. Срок подачи предложений: 12–18 декабря 2026 г.",
+  "buyer": "MAXAM-CHIRCHIQ АЖ",
+  "deadline": "2026-12-18",
+  "budget": "5 070 000 000 UZS (узбекский сум)",
+  "score": 9,
+  "urgency": "средняя",
+  "published": "2026-12-12 09:08:38+00:00",
+  "firstSeen": "2026-12-12T04:20:52+00:00",
+  "npaRefs": [],
+  "url": "https://etender.uzex.uz/lot/530841"
+ },
+ {
   "id": "u-8e8bf5d8b33d30b6",
   "category": "news",
   "source": "UzDaily EN",
