@@ -1,5 +1,44 @@
 [
  {
+  "id": "tw-37038",
+  "category": "uz_tender",
+  "source": "TenderWeek",
+  "origin": "TenderWeek",
+  "titleRu": "Закупка услуги IPTV для Asia Trans Gas",
+  "title": "[TW] Предоставление услуги IPTV",
+  "summaryRu": "Компания Asia Trans Gas СП ООО объявляет о закупке услуги IPTV. Категория закупки: услуги связи и телекоммуникационного оборудования. Полная стоимость, сроки и технические требования в тексте источника не раскрыты.",
+  "buyer": "Asia Trans Gas СП ООО",
+  "deadline": "2026-12-14",
+  "budget": null,
+  "score": 1,
+  "urgency": "низкая",
+  "published": "2026-12-12 00:00:00+00:00",
+  "firstSeen": "2026-12-12T05:20:57+00:00",
+  "npaRefs": [],
+  "url": "https://www.tenderweek.com/tender-37038"
+ },
+ {
+  "id": "lexuz-8660769",
+  "category": "legislation",
+  "source": "lex.uz",
+  "origin": "lex.uz",
+  "titleRu": null,
+  "title": "[НПА] «Ўзбекистон Республикаси Давлат бюджетидан молиялаштириладиган бюджет ташкилотлари бўйича тармоқ, штатлар ва контингентга доир режанинг бажарилиши тўғрисидаги ч",
+  "summaryRu": null,
+  "buyer": null,
+  "deadline": null,
+  "budget": null,
+  "score": 2,
+  "urgency": null,
+  "published": "2026-12-11 10:20:29+00:00",
+  "firstSeen": "2026-12-12T05:20:51+00:00",
+  "npaRefs": [
+   "LEX-8660769",
+   "REG-3255-4"
+  ],
+  "url": "https://lex.uz/docs/-8660769"
+ },
+ {
   "id": "etender-530841",
   "category": "uz_tender",
   "source": "UZEX e-Tender (конкурс)",
