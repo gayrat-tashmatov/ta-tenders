@@ -1,25 +1,25 @@
 {
- "updatedAt": "2026-12-15T08:25:34+00:00",
+ "updatedAt": "2026-12-15T11:25:36+00:00",
  "counts": {
-  "feed": 1703,
-  "items": 1703,
-  "npa": 840,
+  "feed": 1712,
+  "items": 1712,
+  "npa": 844,
   "insights": 48
  },
  "stats": {
-  "items": 23942,
-  "seen": 28553,
-  "npa": 840,
+  "items": 23994,
+  "seen": 28534,
+  "npa": 844,
   "mentions": 14,
-  "notified": 1485
+  "notified": 1487
  },
  "health": [
   {
    "origin": "Kun.uz",
-   "lastRun": "2026-12-15T08:21:43+00:00",
+   "lastRun": "2026-12-15T11:21:48+00:00",
    "lastCount": 15,
-   "lastNonzero": "2026-12-15T08:21:43+00:00",
-   "total": 5309
+   "lastNonzero": "2026-12-15T11:21:48+00:00",
+   "total": 5324
   },
   {
    "origin": "UzDaily EN",
@@ -30,108 +30,108 @@
   },
   {
    "origin": "Podrobno.uz",
-   "lastRun": "2026-12-15T08:21:43+00:00",
+   "lastRun": "2026-12-15T11:21:48+00:00",
    "lastCount": 30,
-   "lastNonzero": "2026-12-15T08:21:43+00:00",
-   "total": 3186
+   "lastNonzero": "2026-12-15T11:21:48+00:00",
+   "total": 3195
   },
   {
    "origin": "UzA.uz",
-   "lastRun": "2026-12-15T08:21:43+00:00",
+   "lastRun": "2026-12-15T11:21:48+00:00",
    "lastCount": 20,
-   "lastNonzero": "2026-12-15T08:21:43+00:00",
-   "total": 3030
+   "lastNonzero": "2026-12-15T11:21:48+00:00",
+   "total": 3038
   },
   {
    "origin": "Spot.uz",
-   "lastRun": "2026-12-15T08:21:43+00:00",
+   "lastRun": "2026-12-15T11:21:48+00:00",
    "lastCount": 20,
-   "lastNonzero": "2026-12-15T08:21:43+00:00",
-   "total": 1732
+   "lastNonzero": "2026-12-15T11:21:48+00:00",
+   "total": 1738
   },
   {
    "origin": "Gazeta.uz",
-   "lastRun": "2026-12-15T08:21:43+00:00",
+   "lastRun": "2026-12-15T11:21:48+00:00",
    "lastCount": 20,
-   "lastNonzero": "2026-12-15T08:21:43+00:00",
-   "total": 1674
+   "lastNonzero": "2026-12-15T11:21:48+00:00",
+   "total": 1675
   },
   {
    "origin": "Nuz.uz",
-   "lastRun": "2026-12-15T08:21:43+00:00",
+   "lastRun": "2026-12-15T11:21:48+00:00",
    "lastCount": 20,
-   "lastNonzero": "2026-12-15T08:21:43+00:00",
-   "total": 1532
+   "lastNonzero": "2026-12-15T11:21:48+00:00",
+   "total": 1538
   },
   {
    "origin": "etender.uzex.uz",
-   "lastRun": "2026-12-15T08:21:43+00:00",
-   "lastCount": 154,
-   "lastNonzero": "2026-12-15T08:21:43+00:00",
-   "total": 1261
+   "lastRun": "2026-12-15T11:21:48+00:00",
+   "lastCount": 147,
+   "lastNonzero": "2026-12-15T11:21:48+00:00",
+   "total": 1263
   },
   {
    "origin": "lex.uz",
-   "lastRun": "2026-12-15T08:21:43+00:00",
-   "lastCount": 107,
-   "lastNonzero": "2026-12-15T08:21:43+00:00",
+   "lastRun": "2026-12-15T11:21:48+00:00",
+   "lastCount": 109,
+   "lastNonzero": "2026-12-15T11:21:48+00:00",
    "total": 613
   },
   {
    "origin": "TenderWeek",
-   "lastRun": "2026-12-15T08:21:43+00:00",
+   "lastRun": "2026-12-15T11:21:48+00:00",
    "lastCount": 120,
-   "lastNonzero": "2026-12-15T08:21:43+00:00",
-   "total": 416
+   "lastNonzero": "2026-12-15T11:21:48+00:00",
+   "total": 421
   },
   {
    "origin": "ungm.org",
-   "lastRun": "2026-12-15T08:21:43+00:00",
-   "lastCount": 57,
-   "lastNonzero": "2026-12-15T08:21:43+00:00",
+   "lastRun": "2026-12-15T11:21:48+00:00",
+   "lastCount": 60,
+   "lastNonzero": "2026-12-15T11:21:48+00:00",
    "total": 376
   },
   {
    "origin": "Review.uz",
-   "lastRun": "2026-12-15T08:21:43+00:00",
+   "lastRun": "2026-12-15T11:21:48+00:00",
    "lastCount": 40,
-   "lastNonzero": "2026-12-15T08:21:43+00:00",
-   "total": 196
+   "lastNonzero": "2026-12-15T11:21:48+00:00",
+   "total": 197
   },
   {
    "origin": "mangofetch.com",
-   "lastRun": "2026-12-15T08:21:43+00:00",
+   "lastRun": "2026-12-15T11:21:48+00:00",
    "lastCount": 77,
-   "lastNonzero": "2026-12-15T08:21:43+00:00",
-   "total": 154
+   "lastNonzero": "2026-12-15T11:21:48+00:00",
+   "total": 158
   },
   {
    "origin": "World Bank",
-   "lastRun": "2026-12-15T08:21:43+00:00",
+   "lastRun": "2026-12-15T11:21:48+00:00",
    "lastCount": 16,
-   "lastNonzero": "2026-12-15T08:21:43+00:00",
+   "lastNonzero": "2026-12-15T11:21:48+00:00",
    "total": 80
   },
   {
    "origin": "Gazeta Экономика",
-   "lastRun": "2026-12-15T08:21:43+00:00",
+   "lastRun": "2026-12-15T11:21:48+00:00",
    "lastCount": 20,
-   "lastNonzero": "2026-12-15T08:21:43+00:00",
+   "lastNonzero": "2026-12-15T11:21:48+00:00",
    "total": 40
   },
   {
    "origin": "uzjobs.uz",
-   "lastRun": "2026-12-15T08:21:43+00:00",
-   "lastCount": 5,
-   "lastNonzero": "2026-12-15T08:21:43+00:00",
-   "total": 32
+   "lastRun": "2026-12-15T11:21:48+00:00",
+   "lastCount": 6,
+   "lastNonzero": "2026-12-15T11:21:48+00:00",
+   "total": 33
   },
   {
    "origin": "iom-careers",
-   "lastRun": "2026-12-15T08:21:43+00:00",
-   "lastCount": 2,
-   "lastNonzero": "2026-12-15T08:21:43+00:00",
-   "total": 23
+   "lastRun": "2026-12-15T11:21:48+00:00",
+   "lastCount": 3,
+   "lastNonzero": "2026-12-15T11:21:48+00:00",
+   "total": 24
   },
   {
    "origin": "AIIB Procurement",
@@ -142,14 +142,14 @@
   },
   {
    "origin": "undp-careers",
-   "lastRun": "2026-12-15T08:21:43+00:00",
+   "lastRun": "2026-12-15T11:21:48+00:00",
    "lastCount": 2,
-   "lastNonzero": "2026-12-15T08:21:43+00:00",
+   "lastNonzero": "2026-12-15T11:21:48+00:00",
    "total": 15
   },
   {
    "origin": "UNDP",
-   "lastRun": "2026-12-15T08:21:43+00:00",
+   "lastRun": "2026-12-15T11:21:48+00:00",
    "lastCount": 0,
    "lastNonzero": "2026-10-15T05:21:15+00:00",
    "total": 10
@@ -163,37 +163,37 @@
   },
   {
    "origin": "isdb.org",
-   "lastRun": "2026-12-15T08:21:43+00:00",
+   "lastRun": "2026-12-15T11:21:48+00:00",
    "lastCount": 0,
    "lastNonzero": "2026-10-23T18:28:14+00:00",
    "total": 4
   },
   {
    "origin": "xt-xarid.uz",
-   "lastRun": "2026-12-15T08:21:43+00:00",
+   "lastRun": "2026-12-15T11:21:48+00:00",
    "lastCount": 0,
    "lastNonzero": "2026-10-05T09:12:22+00:00",
    "total": 4
   },
   {
    "origin": "Tashkent Times",
-   "lastRun": "2026-12-15T08:21:43+00:00",
+   "lastRun": "2026-12-15T11:21:48+00:00",
    "lastCount": 4,
-   "lastNonzero": "2026-12-15T08:21:43+00:00",
+   "lastNonzero": "2026-12-15T11:21:48+00:00",
    "total": 4
   },
   {
    "origin": "grantplus.unops.org",
-   "lastRun": "2026-12-15T08:21:43+00:00",
+   "lastRun": "2026-12-15T11:21:48+00:00",
    "lastCount": 1,
-   "lastNonzero": "2026-12-15T08:21:43+00:00",
+   "lastNonzero": "2026-12-15T11:21:48+00:00",
    "total": 2
   },
   {
    "origin": "unwomen-careers",
-   "lastRun": "2026-12-09T02:44:26+00:00",
+   "lastRun": "2026-12-15T11:21:48+00:00",
    "lastCount": 1,
-   "lastNonzero": "2026-12-09T02:44:26+00:00",
+   "lastNonzero": "2026-12-15T11:21:48+00:00",
    "total": 1
   }
  ],
