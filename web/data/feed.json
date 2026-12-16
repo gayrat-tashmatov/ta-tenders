@@ -1,5 +1,23 @@
 [
  {
+  "id": "etender-531673",
+  "category": "uz_tender",
+  "source": "UZEX e-Tender (конкурс)",
+  "origin": "etender.uzex.uz",
+  "titleRu": "Поставка релейной защиты и автоматики для ГЭС и подстанции",
+  "title": "[etender] «Toshkent viloyati Bo‘stonliq tumanida Pskem daryosida Pskem GESini qurish» loyihasi hamda «Toshkent-500 kV» podstansiyasining 220 kV yacheykasini rekonstruksiya qilish uchun rele himoyasi va avtomati",
+  "summaryRu": "Закупка релейной защиты и устройств автоматики для проекта строительства гидроэлектростанции на реке Псем в Бостанлыйском районе Ташкентской области и реконструкции ячейки 220 кВ подстанции «Ташкент-500 кВ». Заказчик: Служба заказчика гидротехнических работ. Бюджет: 10 111 547 000 узбекских сумов. Срок подачи предложений: до 23 декабря 2026 года.",
+  "buyer": "GIDROQURILISH BUYURTMACHI XIZMATI MCHJ",
+  "deadline": "2026-12-23",
+  "budget": "10 111 547 000 узбекских сумов",
+  "score": 1,
+  "urgency": "низкая",
+  "published": "2026-12-16 19:05:03+00:00",
+  "firstSeen": "2026-12-16T14:21:36+00:00",
+  "npaRefs": [],
+  "url": "https://etender.uzex.uz/lot/531673"
+ },
+ {
   "id": "wb-op00487497",
   "category": "job",
   "source": "World Bank",
