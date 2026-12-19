@@ -18,7 +18,22 @@
   "itemId": "lexuz-8673278",
   "title": "[НПА] Маҳсулотларнинг умумий хавфсизлиги тўғрисида",
   "firstSeen": "2026-12-19T08:04:34+00:00",
-  "mentions": []
+  "mentions": [
+   {
+    "item_id": "u-c0afffc3e3844d0a",
+    "kind": "news",
+    "title": "Маркетплейсы обяжут удалять опасные товары и предупреждать покупателей",
+    "url": "https://nuz.uz/2026/12/19/marketplejsy-obyazhut-udalyat-opasnye-tovary-i-preduprezhdat-pokupatelej/",
+    "added": "2026-12-19T11:21:54+00:00"
+   },
+   {
+    "item_id": "u-c5a031cf55d5dbcc",
+    "kind": "news",
+    "title": "В Узбекистане приняли закон о безопасности товаров: что изменится для покупателей",
+    "url": "https://nuz.uz/2026/12/19/v-uzbekistane-prinyali-zakon-o-bezopasnosti-tovarov-chto-izmenitsya-dlya-pokupatelej/",
+    "added": "2026-12-19T11:21:54+00:00"
+   }
+  ]
  },
  {
   "key": "LEX-8673278",
