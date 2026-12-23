@@ -23077,24 +23077,6 @@
   "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/37675"
  },
  {
-  "id": "tw-36872",
-  "category": "uz_tender",
-  "source": "TenderWeek",
-  "origin": "TenderWeek",
-  "titleRu": "Закупка стационарного телефона с двумя SIM-картами GSM",
-  "title": "[TW] Стационарный телефон с  двумя сим картами GSM",
-  "summaryRu": "Республиканский центр управления сетями телекоммуникаций Узбекистана закупает стационарный телефон с поддержкой двух SIM-карт GSM. Категория: услуги связи и телекоммуникационное оборудование. Смета и сроки подачи в тексте не указаны.",
-  "buyer": "Республиканский центр управления сетями телекоммуникаций Узбекистана ГУП",
-  "deadline": "2026-11-22",
-  "budget": null,
-  "score": 1,
-  "urgency": "низкая",
-  "published": "2026-11-19 00:00:00+00:00",
-  "firstSeen": "2026-11-19T05:22:17+00:00",
-  "npaRefs": [],
-  "url": "https://www.tenderweek.com/tender-36872"
- },
- {
   "id": "mf-d6e01021-2e44-4ca7-a75b-d6733a5d31e3",
   "category": "international_tender",
   "source": "MangoFetch · Germany Trade & Invest",
@@ -26898,24 +26880,6 @@
   "url": "https://www.tenderweek.com/tender-36817"
  },
  {
-  "id": "mf-9571e572-b4f3-459e-bc8c-61e743c646e5",
-  "category": "international_tender",
-  "source": "MangoFetch · Asian Development Bank",
-  "origin": "mangofetch.com",
-  "titleRu": "Консалтинг по оценке воздействия и цифровизации в Казахстане (АБР)",
-  "title": "[ADB·KAZ] Environmental and Social Impact Assessment, Gender, SEAH, Digital, PSA, and Output 2 Design Consulting Firm",
-  "summaryRu": "Азиатский банк развития приглашает консалтинговую фирму для комплексного проекта по оценке экологического и социального воздействия, гендерным вопросам, защите от сексуальных домогательств, цифровизации и разработке дизайна Выхода 2. Страна: Казахстан. Срок подачи: 22 ноября 2026 года.",
-  "buyer": "Asian Development Bank",
-  "deadline": "2026-11-22",
-  "budget": null,
-  "score": 7,
-  "urgency": "высокая",
-  "published": "2026-11-08 00:00:00+00:00",
-  "firstSeen": "2026-11-09T14:25:15+00:00",
-  "npaRefs": [],
-  "url": "https://www.adb.org/node/1189406"
- },
- {
   "id": "ungm-321815",
   "category": "international_tender",
   "source": "UNGM · UN",
@@ -27022,26 +26986,6 @@
   "firstSeen": "2026-11-09T08:23:22+00:00",
   "npaRefs": [],
   "url": "https://www.tenderweek.com/tender-36812"
- },
- {
-  "id": "uzjobs-34078",
-  "category": "job",
-  "source": "UzJobs",
-  "origin": "uzjobs.uz",
-  "titleRu": "Юрист в Проектный офис: восстановление ландшафтов Узбекистана",
-  "title": "[UzJobs] Lawyer",
-  "summaryRu": "Проектный офис (PIU) Всемирного банка ищет штатного юриста для обеспечения правового сопровождения проекта восстановления ландшафтов в Узбекистане. Должность предусматривает юридическую поддержку имплементации, контрактацию, комплаенс с законодательством РУз и политиками Всемирного банка. Срок публикации: 09.11.2026–22.11.2026.",
-  "buyer": "Проектный офис (PIU) проекта RESILAND CA+: Uzbekistan Resilient Landscapes Restoration Project",
-  "deadline": "2026-11-22",
-  "budget": null,
-  "score": 8,
-  "urgency": "высокая",
-  "published": "2026-11-09 07:40:14+00:00",
-  "firstSeen": "2026-11-09T08:22:57+00:00",
-  "npaRefs": [
-   "PP-51"
-  ],
-  "url": "https://uzjobs.uz/e/vakansy_view-34078.html"
  },
  {
   "id": "lexuz-8575723",
